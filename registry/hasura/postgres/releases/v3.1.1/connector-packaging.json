@@ -1,0 +1,14 @@
+{
+  "version": "v3.1.1",
+  "uri": "https://github.com/hasura/ndc-postgres/releases/download/v3.1.1/package.tar.gz",
+  "checksum": {
+    "type": "sha256",
+    "value": "d2f7b6b15bd550d80c76296f663a2c0baca61830187c2197b0901c4de1e7aefd"
+  },
+  "source": {
+    "hash": "05d2ddd3d556404c042d7b2933cf0a0fdc803c5f"
+  },
+  "test": {
+    "test_config_path": "../../tests/test-config.json"
+  }
+}
