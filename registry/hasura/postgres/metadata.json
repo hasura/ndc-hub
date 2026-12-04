@@ -7,7 +7,7 @@
     "tags": [
       "database"
     ],
-    "latest_version": "v3.1.0"
+    "latest_version": "v3.1.1"
   },
   "author": {
     "support_email": "support@hasura.io",
@@ -20,6 +20,11 @@
     "is_open_source": true,
     "repository": "https://github.com/hasura/ndc-postgres",
     "version": [
+      {
+        "tag": "v3.1.1",
+        "hash": "05d2ddd3d556404c042d7b2933cf0a0fdc803c5f",
+        "is_verified": true
+      },
       {
         "tag": "v3.1.0",
         "hash": "5ea4370a7ed4bb68a0136bf73447b0c92c0db5cc",
