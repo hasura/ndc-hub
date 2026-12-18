@@ -2,13 +2,10 @@
   "hub_id": "hasura/mongodb",
   "port": 8083,
   "envs": [
-    "MONGODB_DATABASE_URI=mongodb+srv://user:3CBOCCeint33uBJW@hasura-ddn.fjmew.mongodb.net/public"
+    "MONGODB_DATABASE_URI=$MONGODB_DATABASE_URI"
   ],
   "ddn_workspace": {
-    "enabled": true,
-    "envs": [
-      "MONGODB_DATABASE_URI=mongodb+srv://user:3CBOCCeint33uBJW@hasura-ddn.fjmew.mongodb.net/public"
-    ]
+    "enabled": true
   },
   "snapshots_dir": "snapshots"
 }
