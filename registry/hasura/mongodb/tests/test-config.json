@@ -1,9 +1,6 @@
 {
   "hub_id": "hasura/mongodb",
   "port": 8083,
-  "envs": [
-    "MONGODB_DATABASE_URI=$MONGODB_DATABASE_URI"
-  ],
   "ddn_workspace": {
     "enabled": true
   },
