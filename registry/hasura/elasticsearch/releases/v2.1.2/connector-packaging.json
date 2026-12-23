@@ -1,0 +1,14 @@
+{
+  "version": "v2.1.2",
+  "uri": "https://github.com/hasura/ndc-elasticsearch/releases/download/v2.1.2/connector-definition.tgz",
+  "checksum": {
+    "type": "sha256",
+    "value": "f0f99530fbd270cb73c729da1d0545f87304e3dd2242409e2d8f237fc6c197b4"
+  },
+  "source": {
+    "hash": "54efd221674ba5f07bdf1dac9b3c05e5ccb8c058"
+  },
+  "test": {
+    "test_config_path": "../../tests/test-config.json"
+  }
+}
