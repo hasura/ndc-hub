@@ -1,0 +1,14 @@
+{
+  "version": "v1.2.2",
+  "uri": "https://github.com/hasura/ndc-jvm-mono/releases/download/snowflake%2Fv1.2.2/snowflake-connector-v1.2.2.tar.gz",
+  "checksum": {
+    "type": "sha256",
+    "value": "446d5c856b29d5774e9581d019535f00ab1e6cf3c2391debac4045a1e2e1146d"
+  },
+  "source": {
+    "hash": "90aaf2ccc735c4eda5b16be291576ddfba6b32a5"
+  },
+  "test": {
+    "test_config_path": "../../tests/test-config.json"
+  }
+}
